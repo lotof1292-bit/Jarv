@@ -1,0 +1,19 @@
+[app]
+title = Jarvis Body
+package.name = jarvisbody
+package.domain = org.jarvis.body
+source.dir = .
+source.include_exts = py,png,jpg,kv,atlas,json,html,js,css
+version = 0.1
+requirements = python3,kivy,requests
+orientation = portrait
+android.permissions = INTERNET, CAMERA, RECORD_AUDIO, ACCESS_FINE_LOCATION, RECEIVE_BOOT_COMPLETED, WAKE_LOCK
+android.api = 31
+android.minapi = 21
+android.sdk = 31
+android.ndk = 23b
+android.arch = arm64-v8a
+android.entrypoint = main_app.py
+android.wakelock = True
+android.boot_completed = True
+p4a.branch = master

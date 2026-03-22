@@ -1,0 +1,26 @@
+
+{
+    "core": {
+        "device": "Redmi Note 12 Pro",
+        "ram": "12GB",
+        "status": "Online"
+    },
+    "limbs": [
+        {
+            "name": "Chameleon Ultra",
+            "type": "RFID/NFC",
+            "status": "Ready",
+            "use_case": "Clonación de tarjetas y acceso físico."
+        },
+        {
+            "name": "Pico Pi W",
+            "type": "HID/WiFi",
+            "status": "Ready",
+            "use_case": "Inyección de comandos y puentes WiFi remotos."
+        }
+    ],
+    "objectives": [
+        "Flipper Zero (Sub-1GHz / IR / GPIO)",
+        "Kodedot (BadUSB avanzado)"
+    ]
+}
